@@ -1,3 +1,5 @@
+
+
 # Superstore Sales Analysis Dashboard
 ### Power BI Project Documentation
 
@@ -137,4 +139,8 @@ This project helped me strengthen my understanding of Power BI and practical dat
 <img width="1366" height="768" alt="Screenshot (401)" src="https://github.com/user-attachments/assets/cde4bf40-cf9a-4bd2-ae5c-2848f2476c08" />
 
 # Video of an project is given below:
+
+
+
+https://github.com/user-attachments/assets/44c1eb24-0004-4bb1-9f11-3231803da744
 
